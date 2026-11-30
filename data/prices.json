@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T20:31:36.167Z",
+  "updatedAt": "2026-11-30T08:22:36.782Z",
   "marketCount": 43,
   "productCount": 28,
   "source": "Apple Online Stores — prix publics totaux, hors mensualités",
@@ -1710,7 +1710,7 @@
           "product": "iPhone 17e",
           "category": "iPhone",
           "type": "électronique",
-          "price": 40,
+          "price": 899.00256,
           "url": "https://www.apple.com/ch-fr/shop/buy-iphone/iphone-17e"
         },
         {
@@ -5302,7 +5302,7 @@
           "product": "Studio Display",
           "category": "Mac",
           "type": "électronique",
-          "price": 1599,
+          "price": 1999,
           "url": "https://www.apple.com/us/shop/buy-mac/studio-display"
         },
         {
@@ -5330,7 +5330,7 @@
           "product": "Studio Display",
           "category": "Mac",
           "type": "électronique",
-          "price": 48999,
+          "price": 42999,
           "url": "https://www.apple.com/mx/shop/buy-mac/studio-display"
         },
         {
@@ -5344,7 +5344,7 @@
           "product": "Studio Display",
           "category": "Mac",
           "type": "électronique",
-          "price": 18999,
+          "price": 21999,
           "url": "https://www.apple.com/br/shop/buy-mac/studio-display"
         },
         {
@@ -5358,7 +5358,7 @@
           "product": "Studio Display",
           "category": "Mac",
           "type": "électronique",
-          "price": 1849990,
+          "price": 2199990,
           "url": "https://www.apple.com/cl/shop/buy-mac/studio-display"
         },
         {
@@ -5372,7 +5372,7 @@
           "product": "Studio Display",
           "category": "Mac",
           "type": "électronique",
-          "price": 1699,
+          "price": 2399,
           "url": "https://www.apple.com/at/shop/buy-mac/studio-display"
         },
         {
@@ -5386,7 +5386,7 @@
           "product": "Studio Display",
           "category": "Mac",
           "type": "électronique",
-          "price": 1999,
+          "price": 1699,
           "url": "https://www.apple.com/be-fr/shop/buy-mac/studio-display"
         },
         {
@@ -5428,7 +5428,7 @@
           "product": "Studio Display",
           "category": "Mac",
           "type": "électronique",
-          "price": 1799,
+          "price": 2199,
           "url": "https://www.apple.com/fi/shop/buy-mac/studio-display"
         },
         {
@@ -5442,7 +5442,7 @@
           "product": "Studio Display",
           "category": "Mac",
           "type": "électronique",
-          "price": 2099,
+          "price": 1699,
           "url": "https://www.apple.com/fr/shop/buy-mac/studio-display"
         },
         {
@@ -5456,7 +5456,7 @@
           "product": "Studio Display",
           "category": "Mac",
           "type": "électronique",
-          "price": 1699,
+          "price": 2399,
           "url": "https://www.apple.com/de/shop/buy-mac/studio-display"
         },
         {
@@ -5470,7 +5470,7 @@
           "product": "Studio Display",
           "category": "Mac",
           "type": "électronique",
-          "price": 699990,
+          "price": 829990,
           "url": "https://www.apple.com/hu/shop/buy-mac/studio-display"
         },
         {
@@ -5484,7 +5484,7 @@
           "product": "Studio Display",
           "category": "Mac",
           "type": "électronique",
-          "price": 1699,
+          "price": 2399,
           "url": "https://www.apple.com/ie/shop/buy-mac/studio-display"
         },
         {
@@ -5498,7 +5498,7 @@
           "product": "Studio Display",
           "category": "Mac",
           "type": "électronique",
-          "price": 2099,
+          "price": 1999,
           "url": "https://www.apple.com/it/shop/buy-mac/studio-display"
         },
         {
@@ -5512,7 +5512,7 @@
           "product": "Studio Display",
           "category": "Mac",
           "type": "électronique",
-          "price": 1642.83,
+          "price": 2029.61,
           "url": "https://www.apple.com/lu/shop/buy-mac/studio-display"
         },
         {
@@ -5554,7 +5554,7 @@
           "product": "Studio Display",
           "category": "Mac",
           "type": "électronique",
-          "price": 8799,
+          "price": 10499,
           "url": "https://www.apple.com/pl/shop/buy-mac/studio-display"
         },
         {
@@ -5568,7 +5568,7 @@
           "product": "Studio Display",
           "category": "Mac",
           "type": "électronique",
-          "price": 1999,
+          "price": 1699,
           "url": "https://www.apple.com/pt/shop/buy-mac/studio-display"
         },
         {
@@ -5610,7 +5610,7 @@
           "product": "Studio Display",
           "category": "Mac",
           "type": "électronique",
-          "price": 1399,
+          "price": 1699,
           "url": "https://www.apple.com/ch-fr/shop/buy-mac/studio-display"
         },
         {
@@ -5624,7 +5624,7 @@
           "product": "Studio Display",
           "category": "Mac",
           "type": "électronique",
-          "price": 119999,
+          "price": 99999,
           "url": "https://www.apple.com/tr/shop/buy-mac/studio-display"
         },
         {
@@ -5652,7 +5652,7 @@
           "product": "Studio Display",
           "category": "Mac",
           "type": "électronique",
-          "price": 269800,
+          "price": 389800,
           "url": "https://www.apple.com/jp/shop/buy-mac/studio-display"
         },
         {
@@ -5666,7 +5666,7 @@
           "product": "Studio Display",
           "category": "Mac",
           "type": "électronique",
-          "price": 2999000,
+          "price": 3599000,
           "url": "https://www.apple.com/kr/shop/buy-mac/studio-display"
         },
         {
@@ -5722,7 +5722,7 @@
           "product": "Studio Display",
           "category": "Mac",
           "type": "électronique",
-          "price": 2199,
+          "price": 2699,
           "url": "https://www.apple.com/sg/shop/buy-mac/studio-display"
         },
         {
@@ -5736,7 +5736,7 @@
           "product": "Studio Display",
           "category": "Mac",
           "type": "électronique",
-          "price": 7699,
+          "price": 7999,
           "url": "https://www.apple.com/my/shop/buy-mac/studio-display"
         },
         {
@@ -5750,7 +5750,7 @@
           "product": "Studio Display",
           "category": "Mac",
           "type": "électronique",
-          "price": 52900,
+          "price": 62900,
           "url": "https://www.apple.com/th/shop/buy-mac/studio-display"
         },
         {
@@ -5792,7 +5792,7 @@
           "product": "Studio Display",
           "category": "Mac",
           "type": "électronique",
-          "price": 4899,
+          "price": 3299,
           "url": "https://www.apple.com/nz/shop/buy-mac/studio-display"
         },
         {
@@ -5820,7 +5820,7 @@
           "product": "Studio Display",
           "category": "Mac",
           "type": "électronique",
-          "price": 7999,
+          "price": 6499,
           "url": "https://www.apple.com/ae/shop/buy-mac/studio-display"
         },
         {
@@ -5834,7 +5834,7 @@
           "product": "Studio Display",
           "category": "Mac",
           "type": "électronique",
-          "price": 8999,
+          "price": 7299,
           "url": "https://www.apple.com/sa/shop/buy-mac/studio-display"
         }
       ],
@@ -5856,7 +5856,7 @@
           "product": "Studio Display XDR",
           "category": "Mac",
           "type": "électronique",
-          "price": 2899,
+          "price": 3199,
           "url": "https://www.apple.com/us/shop/buy-mac/studio-display-xdr"
         },
         {
@@ -5884,7 +5884,7 @@
           "product": "Studio Display XDR",
           "category": "Mac",
           "type": "électronique",
-          "price": 70999,
+          "price": 62999,
           "url": "https://www.apple.com/mx/shop/buy-mac/studio-display-xdr"
         },
         {
@@ -5898,7 +5898,7 @@
           "product": "Studio Display XDR",
           "category": "Mac",
           "type": "électronique",
-          "price": 38999,
+          "price": 41999,
           "url": "https://www.apple.com/br/shop/buy-mac/studio-display-xdr"
         },
         {
@@ -5912,7 +5912,7 @@
           "product": "Studio Display XDR",
           "category": "Mac",
           "type": "électronique",
-          "price": 4149990,
+          "price": 3699990,
           "url": "https://www.apple.com/cl/shop/buy-mac/studio-display-xdr"
         },
         {
@@ -5926,7 +5926,7 @@
           "product": "Studio Display XDR",
           "category": "Mac",
           "type": "électronique",
-          "price": 3399,
+          "price": 3799,
           "url": "https://www.apple.com/at/shop/buy-mac/studio-display-xdr"
         },
         {
@@ -5940,7 +5940,7 @@
           "product": "Studio Display XDR",
           "category": "Mac",
           "type": "électronique",
-          "price": 3099,
+          "price": 3799,
           "url": "https://www.apple.com/be-fr/shop/buy-mac/studio-display-xdr"
         },
         {
@@ -5954,7 +5954,7 @@
           "product": "Studio Display XDR",
           "category": "Mac",
           "type": "électronique",
-          "price": 91990,
+          "price": 81990,
           "url": "https://www.apple.com/cz/shop/buy-mac/studio-display-xdr"
         },
         {
@@ -5968,7 +5968,7 @@
           "product": "Studio Display XDR",
           "category": "Mac",
           "type": "électronique",
-          "price": 25999,
+          "price": 26999,
           "url": "https://www.apple.com/dk/shop/buy-mac/studio-display-xdr"
         },
         {
@@ -5982,7 +5982,7 @@
           "product": "Studio Display XDR",
           "category": "Mac",
           "type": "électronique",
-          "price": 3199,
+          "price": 3899,
           "url": "https://www.apple.com/fi/shop/buy-mac/studio-display-xdr"
         },
         {
@@ -6010,7 +6010,7 @@
           "product": "Studio Display XDR",
           "category": "Mac",
           "type": "électronique",
-          "price": 3099,
+          "price": 3799,
           "url": "https://www.apple.com/de/shop/buy-mac/studio-display-xdr"
         },
         {
@@ -6024,7 +6024,7 @@
           "product": "Studio Display XDR",
           "category": "Mac",
           "type": "électronique",
-          "price": 1529990,
+          "price": 1399990,
           "url": "https://www.apple.com/hu/shop/buy-mac/studio-display-xdr"
         },
         {
@@ -6066,7 +6066,7 @@
           "product": "Studio Display XDR",
           "category": "Mac",
           "type": "électronique",
-          "price": 3383.34,
+          "price": 3286.64,
           "url": "https://www.apple.com/lu/shop/buy-mac/studio-display-xdr"
         },
         {
@@ -6080,7 +6080,7 @@
           "product": "Studio Display XDR",
           "category": "Mac",
           "type": "électronique",
-          "price": 3399,
+          "price": 3799,
           "url": "https://www.apple.com/nl/shop/buy-mac/studio-display-xdr"
         },
         {
@@ -6094,7 +6094,7 @@
           "product": "Studio Display XDR",
           "category": "Mac",
           "type": "électronique",
-          "price": 44990,
+          "price": 39990,
           "url": "https://www.apple.com/no/shop/buy-mac/studio-display-xdr"
         },
         {
@@ -6122,7 +6122,7 @@
           "product": "Studio Display XDR",
           "category": "Mac",
           "type": "électronique",
-          "price": 3099,
+          "price": 3499,
           "url": "https://www.apple.com/pt/shop/buy-mac/studio-display-xdr"
         },
         {
@@ -6136,7 +6136,7 @@
           "product": "Studio Display XDR",
           "category": "Mac",
           "type": "électronique",
-          "price": 3099,
+          "price": 3799,
           "url": "https://www.apple.com/es/shop/buy-mac/studio-display-xdr"
         },
         {
@@ -6150,7 +6150,7 @@
           "product": "Studio Display XDR",
           "category": "Mac",
           "type": "électronique",
-          "price": 34995,
+          "price": 39995,
           "url": "https://www.apple.com/se/shop/buy-mac/studio-display-xdr"
         },
         {
@@ -6192,7 +6192,7 @@
           "product": "Studio Display XDR",
           "category": "Mac",
           "type": "électronique",
-          "price": 3299,
+          "price": 2999,
           "url": "https://www.apple.com/uk/shop/buy-mac/studio-display-xdr"
         },
         {
@@ -6220,7 +6220,7 @@
           "product": "Studio Display XDR",
           "category": "Mac",
           "type": "électronique",
-          "price": 5699000,
+          "price": 4599000,
           "url": "https://www.apple.com/kr/shop/buy-mac/studio-display-xdr"
         },
         {
@@ -6248,7 +6248,7 @@
           "product": "Studio Display XDR",
           "category": "Mac",
           "type": "électronique",
-          "price": 21999,
+          "price": 24499,
           "url": "https://www.apple.com/hk/shop/buy-mac/studio-display-xdr"
         },
         {
@@ -6290,7 +6290,7 @@
           "product": "Studio Display XDR",
           "category": "Mac",
           "type": "électronique",
-          "price": 11999,
+          "price": 14699,
           "url": "https://www.apple.com/my/shop/buy-mac/studio-display-xdr"
         },
         {
@@ -6304,7 +6304,7 @@
           "product": "Studio Display XDR",
           "category": "Mac",
           "type": "électronique",
-          "price": 109900,
+          "price": 107900,
           "url": "https://www.apple.com/th/shop/buy-mac/studio-display-xdr"
         },
         {
@@ -6318,7 +6318,7 @@
           "product": "Studio Display XDR",
           "category": "Mac",
           "type": "électronique",
-          "price": 389900,
+          "price": 439900,
           "url": "https://www.apple.com/in/shop/buy-mac/studio-display-xdr"
         },
         {
@@ -6332,7 +6332,7 @@
           "product": "Studio Display XDR",
           "category": "Mac",
           "type": "électronique",
-          "price": 4799,
+          "price": 5299,
           "url": "https://www.apple.com/au/shop/buy-mac/studio-display-xdr"
         },
         {
@@ -6346,7 +6346,7 @@
           "product": "Studio Display XDR",
           "category": "Mac",
           "type": "électronique",
-          "price": 7699,
+          "price": 6999,
           "url": "https://www.apple.com/nz/shop/buy-mac/studio-display-xdr"
         },
         {
@@ -6360,7 +6360,7 @@
           "product": "Studio Display XDR",
           "category": "Mac",
           "type": "électronique",
-          "price": 219999,
+          "price": 214999,
           "url": "https://www.apple.com/ph/shop/buy-mac/studio-display-xdr"
         },
         {
@@ -6374,7 +6374,7 @@
           "product": "Studio Display XDR",
           "category": "Mac",
           "type": "électronique",
-          "price": 13499,
+          "price": 13099,
           "url": "https://www.apple.com/ae/shop/buy-mac/studio-display-xdr"
         },
         {
@@ -6388,7 +6388,7 @@
           "product": "Studio Display XDR",
           "category": "Mac",
           "type": "électronique",
-          "price": 16399,
+          "price": 14999,
           "url": "https://www.apple.com/sa/shop/buy-mac/studio-display-xdr"
         }
       ],
@@ -10274,7 +10274,7 @@
           "product": "AirPods 4",
           "category": "AirPods",
           "type": "électronique",
-          "price": 179,
+          "price": 209,
           "url": "https://www.apple.com/ca/shop/buy-airpods/airpods-4"
         },
         {
@@ -10302,7 +10302,7 @@
           "product": "AirPods 4",
           "category": "AirPods",
           "type": "électronique",
-          "price": 1699,
+          "price": 1499,
           "url": "https://www.apple.com/br/shop/buy-airpods/airpods-4"
         },
         {
@@ -10330,7 +10330,7 @@
           "product": "AirPods 4",
           "category": "AirPods",
           "type": "électronique",
-          "price": 169,
+          "price": 149,
           "url": "https://www.apple.com/at/shop/buy-airpods/airpods-4"
         },
         {
@@ -10344,7 +10344,7 @@
           "product": "AirPods 4",
           "category": "AirPods",
           "type": "électronique",
-          "price": 169,
+          "price": 149,
           "url": "https://www.apple.com/be-fr/shop/buy-airpods/airpods-4"
         },
         {
@@ -10372,7 +10372,7 @@
           "product": "AirPods 4",
           "category": "AirPods",
           "type": "électronique",
-          "price": 1299,
+          "price": 1099,
           "url": "https://www.apple.com/dk/shop/buy-airpods/airpods-4"
         },
         {
@@ -10414,7 +10414,7 @@
           "product": "AirPods 4",
           "category": "AirPods",
           "type": "électronique",
-          "price": 149,
+          "price": 169,
           "url": "https://www.apple.com/de/shop/buy-airpods/airpods-4"
         },
         {
@@ -10610,7 +10610,7 @@
           "product": "AirPods 4",
           "category": "AirPods",
           "type": "électronique",
-          "price": 27800,
+          "price": 23800,
           "url": "https://www.apple.com/jp/shop/buy-airpods/airpods-4"
         },
         {
@@ -10624,7 +10624,7 @@
           "product": "AirPods 4",
           "category": "AirPods",
           "type": "électronique",
-          "price": 229000,
+          "price": 199000,
           "url": "https://www.apple.com/kr/shop/buy-airpods/airpods-4"
         },
         {
@@ -10680,7 +10680,7 @@
           "product": "AirPods 4",
           "category": "AirPods",
           "type": "électronique",
-          "price": 219,
+          "price": 199,
           "url": "https://www.apple.com/sg/shop/buy-airpods/airpods-4"
         },
         {
@@ -10722,7 +10722,7 @@
           "product": "AirPods 4",
           "category": "AirPods",
           "type": "électronique",
-          "price": 17900,
+          "price": 14900,
           "url": "https://www.apple.com/in/shop/buy-airpods/airpods-4"
         },
         {
@@ -10764,7 +10764,7 @@
           "product": "AirPods 4",
           "category": "AirPods",
           "type": "électronique",
-          "price": 9490,
+          "price": 10990,
           "url": "https://www.apple.com/ph/shop/buy-airpods/airpods-4"
         },
         {
@@ -12760,6 +12760,20 @@
           "url": "https://www.apple.com/pl/shop/buy-homepod/homepod-mini"
         },
         {
+          "code": "pt",
+          "country": "Portugal",
+          "base": "https://www.apple.com/pt/",
+          "currency": "EUR",
+          "isoNumeric": "620",
+          "region": "Europe",
+          "flag": "🇵🇹",
+          "product": "HomePod mini",
+          "category": "TV & Maison",
+          "type": "électronique",
+          "price": 240,
+          "url": "https://www.apple.com/pt/shop/buy-homepod/homepod-mini"
+        },
+        {
           "code": "es",
           "country": "Spain",
           "base": "https://www.apple.com/es/",
@@ -12970,7 +12984,7 @@
           "url": "https://www.apple.com/nz/shop/buy-homepod/homepod-mini"
         }
       ],
-      "count": 33
+      "count": 34
     },
     "HomePod": {
       "category": "TV & Maison",
@@ -13230,6 +13244,20 @@
           "url": "https://www.apple.com/pl/shop/buy-homepod/homepod"
         },
         {
+          "code": "pt",
+          "country": "Portugal",
+          "base": "https://www.apple.com/pt/",
+          "currency": "EUR",
+          "isoNumeric": "620",
+          "region": "Europe",
+          "flag": "🇵🇹",
+          "product": "HomePod",
+          "category": "TV & Maison",
+          "type": "électronique",
+          "price": 240,
+          "url": "https://www.apple.com/pt/shop/buy-homepod/homepod"
+        },
+        {
           "code": "es",
           "country": "Spain",
           "base": "https://www.apple.com/es/",
@@ -13440,7 +13468,7 @@
           "url": "https://www.apple.com/nz/shop/buy-homepod/homepod"
         }
       ],
-      "count": 33
+      "count": 34
     },
     "AirTag": {
       "category": "AirTag",
@@ -13458,7 +13486,7 @@
           "product": "AirTag",
           "category": "AirTag",
           "type": "électronique",
-          "price": 29,
+          "price": 99,
           "url": "https://www.apple.com/us/shop/buy-airtag/airtag"
         },
         {
@@ -13528,7 +13556,7 @@
           "product": "AirTag",
           "category": "AirTag",
           "type": "électronique",
-          "price": 35,
+          "price": 119,
           "url": "https://www.apple.com/at/shop/buy-airtag/airtag"
         },
         {
@@ -13542,7 +13570,7 @@
           "product": "AirTag",
           "category": "AirTag",
           "type": "électronique",
-          "price": 119,
+          "price": 35,
           "url": "https://www.apple.com/be-fr/shop/buy-airtag/airtag"
         },
         {
@@ -13598,7 +13626,7 @@
           "product": "AirTag",
           "category": "AirTag",
           "type": "électronique",
-          "price": 35,
+          "price": 119,
           "url": "https://www.apple.com/fr/shop/buy-airtag/airtag"
         },
         {
@@ -13640,7 +13668,7 @@
           "product": "AirTag",
           "category": "AirTag",
           "type": "électronique",
-          "price": 35,
+          "price": 119,
           "url": "https://www.apple.com/ie/shop/buy-airtag/airtag"
         },
         {
@@ -13668,7 +13696,7 @@
           "product": "AirTag",
           "category": "AirTag",
           "type": "électronique",
-          "price": 33.85,
+          "price": 115.07,
           "url": "https://www.apple.com/lu/shop/buy-airtag/airtag"
         },
         {
@@ -13738,7 +13766,7 @@
           "product": "AirTag",
           "category": "AirTag",
           "type": "électronique",
-          "price": 119,
+          "price": 35,
           "url": "https://www.apple.com/es/shop/buy-airtag/airtag"
         },
         {
@@ -13766,7 +13794,7 @@
           "product": "AirTag",
           "category": "AirTag",
           "type": "électronique",
-          "price": 99,
+          "price": 29,
           "url": "https://www.apple.com/ch-fr/shop/buy-airtag/airtag"
         },
         {
@@ -13780,7 +13808,7 @@
           "product": "AirTag",
           "category": "AirTag",
           "type": "électronique",
-          "price": 5499,
+          "price": 1599,
           "url": "https://www.apple.com/tr/shop/buy-airtag/airtag"
         },
         {
@@ -13822,7 +13850,7 @@
           "product": "AirTag",
           "category": "AirTag",
           "type": "électronique",
-          "price": 49000,
+          "price": 169000,
           "url": "https://www.apple.com/kr/shop/buy-airtag/airtag"
         },
         {
@@ -13864,7 +13892,7 @@
           "product": "AirTag",
           "category": "AirTag",
           "type": "électronique",
-          "price": 3390,
+          "price": 990,
           "url": "https://www.apple.com/tw/shop/buy-airtag/airtag"
         },
         {
@@ -13934,7 +13962,7 @@
           "product": "AirTag",
           "category": "AirTag",
           "type": "électronique",
-          "price": 165,
+          "price": 49,
           "url": "https://www.apple.com/au/shop/buy-airtag/airtag"
         },
         {
@@ -13948,7 +13976,7 @@
           "product": "AirTag",
           "category": "AirTag",
           "type": "électronique",
-          "price": 199,
+          "price": 59,
           "url": "https://www.apple.com/nz/shop/buy-airtag/airtag"
         },
         {
@@ -13962,7 +13990,7 @@
           "product": "AirTag",
           "category": "AirTag",
           "type": "électronique",
-          "price": 1990,
+          "price": 6790,
           "url": "https://www.apple.com/ph/shop/buy-airtag/airtag"
         },
         {
@@ -13976,7 +14004,7 @@
           "product": "AirTag",
           "category": "AirTag",
           "type": "électronique",
-          "price": 2990000,
+          "price": 890000,
           "url": "https://www.apple.com/vn/shop/buy-airtag/airtag"
         },
         {
